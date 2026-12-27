@@ -1,0 +1,19 @@
+name: NullDonations
+version: 1.1.0
+main: eu.nullstudio.nulldonations.NullDonations
+api-version: '1.21.11'
+softdepend: [Vault]
+commands:
+  donate:
+    description: Donate money through the configured economy safely
+    usage: /donate <amount>
+    permission: nulldonations.donate
+  nulldonations:
+    aliases: [nd, donations]
+    description: Donation and giveaway management
+    usage: /nd
+permissions:
+  nulldonations.donate: {default: true}
+  nulldonations.admin: {default: op}
+  nulldonations.history: {default: op}
+  nulldonations.giveaway: {default: true}

@@ -1,0 +1,27 @@
+# NullDonations - Paper 1.20.6 / Java 21
+settings:
+  enabled: true
+  recipient: "CHANGE_ME" # Set the exact Minecraft account receiving donations
+  currency-symbol: "$"
+  minimum-donation: 1.0
+  maximum-donation: 100000.0
+  notification-cooldown-seconds: 2
+  hide-donor-name: false
+  hide-amount: false
+notifications:
+  audience: "ALL" # ALL, DONOR, PERMISSION
+  permission: "nulldonations.notify"
+  sound: "ENTITY_PLAYER_LEVELUP"
+  title: "&6&lNEW DONATION!"
+  subtitle: "&e{player} &7donated &a{amount}"
+  chat: "&8[&6DONATION&8] &e{player} &7donated &a{amount}&7!"
+giveaways:
+  minimum-playtime-minutes: 0
+  entry-permission: ""
+messages:
+  prefix: "&8[&bNullDonations&8] &r"
+  disabled: "&cDonations are temporarily disabled."
+  economy-missing: "&cVault economy was not found. Install Vault and an economy plugin."
+  invalid-amount: "&cEnter a valid amount within the configured limits."
+  donation-success: "&aYour donation of {amount} was processed successfully."
+  no-permission: "&cYou do not have permission."
